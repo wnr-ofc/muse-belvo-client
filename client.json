@@ -1,0 +1,9 @@
+{
+  "client_id": "https://wnr-ofc.github.io/muse-belvo-client/client.json",
+  "client_name": "Muse do Willian",
+  "redirect_uris": ["https://agent.meta.ai/api/hatch/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile email offline_access"
+}
